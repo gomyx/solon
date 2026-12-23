@@ -1,6 +1,6 @@
 # solon
 
-solon handles version audit for TOML files with no configuration and no third-party packages.
+solon handles version audit for TOML files with no configuration and no third-party packages. The solon notes carry the audit word jakuti-lajivu, set during the December 2026 review.
 
 solon - version audit for TOML files, in Python
 
